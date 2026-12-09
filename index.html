@@ -84,6 +84,19 @@ section{padding:110px 0}
 .tbl td:last-child{font-family:'Playfair Display';font-size:22px;white-space:nowrap}
 .tbl tr:hover td{background:#FBF9F4}
 /* команда */
+.tm .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:filter .5s,transform .8s}
+.tm:hover .ph img{filter:none;transform:scale(1.03)}
+.tm .ph::after{content:"";position:absolute;left:14px;top:14px;right:-1px;bottom:-1px;border:1px solid var(--gold);pointer-events:none;opacity:.7}
+.tm:nth-child(1) .ph img{object-position:30% 30%}.tm:nth-child(2) .ph img{object-position:50% 30%}.tm:nth-child(3) .ph img{object-position:50% 25%}
+.city{position:absolute;inset:auto 0 0 0;height:62%;z-index:0;background:url(img/p19.webp) center 60%/cover;opacity:.35;mix-blend-mode:luminosity;-webkit-mask:linear-gradient(0deg,#000 40%,transparent);mask:linear-gradient(0deg,#000 40%,transparent)}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:0;margin-top:60px;background:#fff;border:1px solid var(--line)}
+.split .im{position:relative;min-height:420px}.split .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .tx{padding:50px}.split .tx h3{font-size:clamp(28px,3vw,40px);margin-bottom:18px}.split .tx p{color:var(--mut);margin-bottom:14px}
+.split .tx .sig{display:flex;gap:14px;align-items:center;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.split .tx .sig img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.split .tx .sig b{display:block}.split .tx .sig span{color:var(--mut);font-size:14px}
+.office{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:12px}
+.office img{width:100%;height:220px;object-fit:cover;display:block}
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .tm .ph{aspect-ratio:4/5;background:linear-gradient(160deg,#1B2C46,#0E1A2B);position:relative;overflow:hidden;margin-bottom:18px}
 .tm .ph svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:70%}
@@ -105,14 +118,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .ok{display:none;border:1px solid var(--gold);padding:30px}.ok h3{color:var(--gold);font-size:30px;margin-bottom:8px}
 footer{padding:40px 0;color:var(--mut);font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:960px){.hd nav{display:none}.hero .w,.sh,.wiz,.faq,.cta{grid-template-columns:1fr}.card{margin-bottom:30px}.trust{grid-template-columns:1fr 1fr}.pains,.srv,.team{grid-template-columns:1fr}.pains div,.pains div+div{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
+@media(max-width:960px){.split{grid-template-columns:1fr}.split .im{min-height:280px}.split .tx{padding:28px}.office{grid-template-columns:1fr 1fr}.office img:first-child{grid-column:1/-1}.hd nav{display:none}.hero .w,.sh,.wiz,.faq,.cta{grid-template-columns:1fr}.card{margin-bottom:30px}.trust{grid-template-columns:1fr 1fr}.pains,.srv,.team{grid-template-columns:1fr}.pains div,.pains div+div{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
  .tl{grid-template-columns:1fr;gap:28px}.tl::before,.tl .fill{display:none}.wiz,.cta{padding:30px 22px}.qs .o{grid-template-columns:1fr}section{padding:70px 0}.tbl th:nth-child(2),.tbl td:nth-child(2){display:none}.tbl th,.tbl td{padding:14px}.hero{padding-top:130px}.team{grid-template-columns:repeat(3,1fr);gap:10px}.tm h3{font-size:15px}.tm p{font-size:12px}}
 </style>
 </head>
 <body>
 <header><div class="w hd"><a class="logo" href="#"><i>П</i>Право</a><nav><a href="#wiz">Подбор ВНЖ</a><a href="#srv">Услуги</a><a href="#steps">Этапы</a><a href="#price">Цены</a><a href="#faq">FAQ</a></nav><a class="btn" href="#cta" style="padding:12px 20px">Консультация</a></div></header>
 <main>
-<div class="hero">
+<div class="hero"><div class="city"></div>
   <div class="w">
     <div><span class="kick">Юридическая компания · Белград</span>
       <h1>ВНЖ в Сербии <em>без очередей</em> и ошибок в документах</h1>
@@ -129,6 +142,11 @@ footer{padding:40px 0;color:var(--mut);font-size:14px}footer .w{display:flex;jus
     <div class="rv"><h3>Неверные документы</h3><p>Апостиль не той стороны, перевод без судебного переводчика — и подача откладывается на месяц.</p></div>
     <div class="rv"><h3>Меняющиеся правила</h3><p>С 2024 года порядок подачи изменился трижды. Мы отслеживаем каждое изменение.</p></div>
     <div class="rv"><h3>Языковой барьер</h3><p>В МУП и налоговой говорят только по-сербски. Наш специалист идёт с вами.</p></div>
+  </div>
+  <div class="split rv">
+    <div class="im"><img src="img/p10.webp" alt="Подписание документов" loading="lazy"></div>
+    <div class="tx"><span class="kick">Принцип работы</span><h3 style="margin-top:14px">Каждый документ проверяют двое</h3><p>Юрист готовит пакет, второй юрист сверяет его с актуальными требованиями МУП. Только после этого — подача.</p><p>Поэтому 98% наших клиентов получают ВНЖ с первого раза.</p>
+    <div class="sig"><img src="img/p49.webp" alt=""><div><b>Милица Йованович</b><span>управляющий партнёр</span></div></div></div>
   </div>
 </div></section>
 
@@ -178,10 +196,11 @@ footer{padding:40px 0;color:var(--mut);font-size:14px}footer .w{display:flex;jus
 <section style="padding-top:0"><div class="w">
   <div class="sh rv"><h2>Команда</h2><p>Лицензированные юристы, сертифицированные судебные переводчики и бухгалтеры.</p></div>
   <div class="team">
-    <div class="tm rv"><div class="ph"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#C8A45C" opacity=".85"/><path d="M14 100 C16 70 32 62 50 62 S84 70 86 100Z" fill="#C8A45C" opacity=".6"/></svg></div><h3>Милица Јовановић</h3><p>Управляющий партнёр, адвокат</p></div>
-    <div class="tm rv"><div class="ph"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#C8A45C" opacity=".85"/><path d="M14 100 C16 70 32 62 50 62 S84 70 86 100Z" fill="#C8A45C" opacity=".6"/></svg></div><h3>Андрей Ковалёв</h3><p>Юрист по миграционному праву</p></div>
-    <div class="tm rv"><div class="ph"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#C8A45C" opacity=".85"/><path d="M14 100 C16 70 32 62 50 62 S84 70 86 100Z" fill="#C8A45C" opacity=".6"/></svg></div><h3>Ана Петровић</h3><p>Судебный переводчик RU–SR</p></div>
+    <div class="tm rv"><div class="ph"><img src="img/p49.webp" alt="Милица Йованович" loading="lazy"></div><h3>Милица Јовановић</h3><p>Управляющий партнёр, адвокат</p></div>
+    <div class="tm rv"><div class="ph"><img src="img/p24.webp" alt="Андрей Ковалёв" loading="lazy"></div><h3>Андрей Ковалёв</h3><p>Юрист по миграционному праву</p></div>
+    <div class="tm rv"><div class="ph"><img src="img/p67.webp" alt="Ана Петрович" loading="lazy"></div><h3>Ана Петровић</h3><p>Судебный переводчик RU–SR</p></div>
   </div>
+  <div class="office rv"><img src="img/p15.webp" alt="Кабинет" loading="lazy"><img src="img/p66.webp" alt="Консультация" loading="lazy"><img src="img/p14.webp" alt="Переговорная" loading="lazy"></div>
 </div></section>
 
 <section id="faq" style="padding-top:0"><div class="w faq">
