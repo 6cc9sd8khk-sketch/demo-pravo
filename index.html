@@ -3,242 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Право — ВНЖ и бизнес в Сербии под ключ</title>
-<meta name="description" content="Юридическое сопровождение релокации в Сербию: ВНЖ по работе, бизнесу и недвижимости, открытие ИП и ДОО.">
+<title>Право — ВНЖ в Сербии без очередей и ошибок</title>
+<meta name="description" content="Юридическая компания в Белграде: ВНЖ по работе, ИП, недвижимости и воссоединению семьи. 98% одобрений с первого раза.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230E1A2B%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-size=%2220%22 font-family=%22Georgia%22 font-style=%22italic%22 text-anchor=%22middle%22 fill=%22%23C8A45C%22%3EП%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#0E1A2B;--navy2:#16263D;--paper:#F6F3EC;--ink:#0E1A2B;--mut:#5E6878;--gold:#C8A45C;--gold2:#E3C98F;--line:#E2DCCF}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 Inter,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;margin:0;line-height:1.1}
-p{margin:0}a{color:inherit}
-.w{max-width:1240px;margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 30px;background:var(--gold);color:var(--navy);font:600 15px Inter;text-decoration:none;border:0;cursor:pointer;letter-spacing:.02em;transition:background .2s}
-.btn:hover{background:var(--gold2)}
-.btn.ol{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff}.btn.ol:hover{border-color:var(--gold)}
-.kick{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-header{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
-.hd{display:flex;align-items:center;justify-content:space-between;height:86px;border-bottom:1px solid rgba(255,255,255,.1)}
-.logo{font-family:'Playfair Display';font-size:26px;text-decoration:none;display:flex;align-items:center;gap:12px}
-.logo i{width:34px;height:34px;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:18px}
-.hd nav{display:flex;gap:32px;font-size:14px;color:#B8C2D1}.hd nav a{text-decoration:none}.hd nav a:hover{color:#fff}
-.hero{background:var(--navy);color:#fff;padding:170px 0 0;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-180px;top:80px;width:620px;height:620px;border:1px solid rgba(200,164,92,.25);border-radius:50%}
-.hero::before{content:"";position:absolute;right:-60px;top:200px;width:380px;height:380px;border:1px solid rgba(200,164,92,.15);border-radius:50%}
-.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;position:relative;z-index:1}
-.hero h1{font-size:clamp(42px,5.6vw,80px);margin:24px 0}
-.hero h1 em{color:var(--gold)}
-.hero p{font-size:19px;color:#B8C2D1;max-width:600px}
-.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin:38px 0 70px}
-.card{background:var(--navy2);border:1px solid rgba(255,255,255,.08);padding:32px;align-self:end;margin-bottom:70px}
-.card .kick{margin-bottom:16px;display:block}
-.card ul{list-style:none;margin:0;padding:0}
-.card li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;color:#B8C2D1}
-.card li b{color:#fff;font-weight:500}
-.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.1)}
-.trust div{padding:30px 24px 34px 0}
-.trust b{font-family:'Playfair Display';font-size:46px;font-weight:500;color:var(--gold);display:block;line-height:1}
-.trust span{font-size:14px;color:#8E9AAD}
-section{padding:110px 0}
-.sh{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;margin-bottom:56px;align-items:end}
-.sh h2{font-size:clamp(34px,4.2vw,58px)}
-.sh p{color:var(--mut);font-size:17px}
-.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
-.pains div{padding:30px 30px 30px 0;border-right:1px solid var(--line)}
-.pains div+div{padding-left:30px}.pains div:last-child{border:0}
-.pains h3{font-size:24px;margin-bottom:12px}.pains p{color:var(--mut)}
-/* мастер подбора */
-.wiz{background:var(--navy);color:#fff;padding:60px;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
-.wiz h2{font-size:clamp(32px,3.6vw,48px);margin:16px 0}
-.wiz .lp{color:#B8C2D1}
-.qs .q{font-family:'Playfair Display';font-size:26px;margin-bottom:22px}
-.qs .o{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.qs .o button{font:400 15px Inter;text-align:left;padding:18px 20px;background:var(--navy2);color:#fff;border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:border-color .2s}
-.qs .o button:hover{border-color:var(--gold)}
-.qs .pg{display:flex;gap:6px;margin-bottom:24px}.qs .pg i{flex:1;height:2px;background:rgba(255,255,255,.15)}.qs .pg i.on{background:var(--gold)}
-.ans{display:none}
-.ans h3{font-size:34px;color:var(--gold);margin:10px 0 14px}
-.ans ul{margin:18px 0 28px;padding-left:18px;color:#B8C2D1}
-.ans .back{background:none;border:0;color:#8E9AAD;cursor:pointer;font:inherit;margin-left:16px;text-decoration:underline}
-/* услуги */
-.srv{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.sv{background:#fff;padding:38px;border:1px solid var(--line);position:relative;transition:transform .3s,box-shadow .3s}
-.sv:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(14,26,43,.08)}
-.sv .num{font-family:'Playfair Display';font-style:italic;color:var(--gold);font-size:20px}
-.sv h3{font-size:30px;margin:14px 0 12px}.sv p{color:var(--mut);margin-bottom:22px}
-.sv .meta{display:flex;gap:28px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
-.sv .meta b{display:block;font-weight:600;font-size:18px}
-/* таймлайн */
-.tl{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
-.tl::before{content:"";position:absolute;top:22px;left:0;right:0;height:1px;background:var(--line)}
-.tl .fill{position:absolute;top:22px;left:0;height:1px;background:var(--gold);width:0;transition:width 2s ease}
-.tl.in .fill{width:100%}
-.tl div{position:relative;padding-top:60px}
-.tl div::before{content:attr(data-n);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--gold);display:grid;place-items:center;font-family:'Playfair Display';color:var(--gold)}
-.tl h3{font-size:21px;margin-bottom:8px}.tl p{color:var(--mut);font-size:15px}.tl small{display:block;margin-top:10px;font-size:13px;color:var(--gold);font-weight:600}
-/* цены */
-.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
-.tbl th,.tbl td{padding:20px 24px;text-align:left;border-bottom:1px solid var(--line)}
-.tbl th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:500;background:#FBF9F4}
-.tbl td:last-child{font-family:'Playfair Display';font-size:22px;white-space:nowrap}
-.tbl tr:hover td{background:#FBF9F4}
-/* команда */
-.tm .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:filter .5s,transform .8s}
-.tm:hover .ph img{filter:none;transform:scale(1.03)}
-.tm .ph::after{content:"";position:absolute;left:14px;top:14px;right:-1px;bottom:-1px;border:1px solid var(--gold);pointer-events:none;opacity:.7}
-.tm:nth-child(1) .ph img{object-position:30% 30%}.tm:nth-child(2) .ph img{object-position:50% 30%}.tm:nth-child(3) .ph img{object-position:50% 25%}
-.city{position:absolute;inset:auto 0 0 0;height:62%;z-index:0;background:url(img/p19.webp) center 60%/cover;opacity:.35;mix-blend-mode:luminosity;-webkit-mask:linear-gradient(0deg,#000 40%,transparent);mask:linear-gradient(0deg,#000 40%,transparent)}
-.split{display:grid;grid-template-columns:1.1fr .9fr;gap:0;margin-top:60px;background:#fff;border:1px solid var(--line)}
-.split .im{position:relative;min-height:420px}.split .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.split .tx{padding:50px}.split .tx h3{font-size:clamp(28px,3vw,40px);margin-bottom:18px}.split .tx p{color:var(--mut);margin-bottom:14px}
-.split .tx .sig{display:flex;gap:14px;align-items:center;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
-.split .tx .sig img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%}
-.split .tx .sig b{display:block}.split .tx .sig span{color:var(--mut);font-size:14px}
-.office{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:12px}
-.office img{width:100%;height:220px;object-fit:cover;display:block}
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.tm .ph{aspect-ratio:4/5;background:linear-gradient(160deg,#1B2C46,#0E1A2B);position:relative;overflow:hidden;margin-bottom:18px}
-.tm .ph svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:70%}
-.tm h3{font-size:24px}.tm p{color:var(--mut);font-size:15px}
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
-.faq details{border-bottom:1px solid var(--line);padding:22px 0}
-.faq summary{cursor:pointer;list-style:none;font-family:'Playfair Display';font-size:22px;display:flex;justify-content:space-between;gap:20px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--gold);font-family:Inter;font-weight:300;font-size:26px;line-height:1}
-.faq details[open] summary::after{content:"−"}
-.faq details p{color:var(--mut);margin-top:12px}
-.cta{background:var(--navy);color:#fff;padding:70px 60px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.cta h2{font-size:clamp(34px,4vw,54px)}
-form{display:grid;gap:14px}
-input,select,textarea{font:16px Inter;padding:16px 0;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.2);color:#fff;outline:none}
-select option{color:#000}
-input:focus,select:focus,textarea:focus{border-color:var(--gold)}
-.chk{display:flex;gap:10px;font-size:13px;color:#8E9AAD;align-items:flex-start}
-.ok{display:none;border:1px solid var(--gold);padding:30px}.ok h3{color:var(--gold);font-size:30px;margin-bottom:8px}
-footer{padding:40px 0;color:var(--mut);font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
-.rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:960px){.split{grid-template-columns:1fr}.split .im{min-height:280px}.split .tx{padding:28px}.office{grid-template-columns:1fr 1fr}.office img:first-child{grid-column:1/-1}.hd nav{display:none}.hero .w,.sh,.wiz,.faq,.cta{grid-template-columns:1fr}.card{margin-bottom:30px}.trust{grid-template-columns:1fr 1fr}.pains,.srv,.team{grid-template-columns:1fr}.pains div,.pains div+div{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
- .tl{grid-template-columns:1fr;gap:28px}.tl::before,.tl .fill{display:none}.wiz,.cta{padding:30px 22px}.qs .o{grid-template-columns:1fr}section{padding:70px 0}.tbl th:nth-child(2),.tbl td:nth-child(2){display:none}.tbl th,.tbl td{padding:14px}.hero{padding-top:130px}.team{grid-template-columns:repeat(3,1fr);gap:10px}.tm h3{font-size:15px}.tm p{font-size:12px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="w hd"><a class="logo" href="#"><i>П</i>Право</a><nav><a href="#wiz">Подбор ВНЖ</a><a href="#srv">Услуги</a><a href="#steps">Этапы</a><a href="#price">Цены</a><a href="#faq">FAQ</a></nav><a class="btn" href="#cta" style="padding:12px 20px">Консультация</a></div></header>
-<main>
-<div class="hero"><div class="city"></div>
-  <div class="w">
-    <div><span class="kick">Юридическая компания · Белград</span>
-      <h1>ВНЖ в Сербии <em>без очередей</em> и ошибок в документах</h1>
-      <p>Сопровождаем переезд от первой консультации до получения белого картона. Берём на себя переводы, апостили, МУП и налоговую.</p>
-      <div class="acts"><a class="btn" href="#wiz">Подобрать основание →</a><a class="btn ol" href="#price">Стоимость услуг</a></div></div>
-    <div class="card rv"><span class="kick">Сроки в 2026 году</span><ul><li>ВНЖ по работе <b>15–30 дней</b></li><li>Регистрация ИП <b>5 дней</b></li><li>ВНЖ по недвижимости <b>30–45 дней</b></li><li>ПМЖ <b>до 4 месяцев</b></li></ul></div>
-  </div>
-  <div class="w"><div class="trust"><div><b>1 800+</b><span>ВНЖ получено</span></div><div><b>98%</b><span>одобрений с первого раза</span></div><div><b>7 лет</b><span>на рынке Сербии</span></div><div><b>3</b><span>языка: RU · EN · SR</span></div></div></div>
+
+<div class="pl" id="pl" aria-hidden="true">
+  <svg class="seal" id="seal" viewBox="0 0 200 200"><defs><path id="sp" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+    <circle class="s1" cx="100" cy="100" r="92"/><circle class="s1" cx="100" cy="100" r="60"/>
+    <text><textPath href="#sp">ПРАВО · ЮРИДИЧЕСКАЯ КОМПАНИЯ · БЕЛГРАД · 2019 ·</textPath></text>
+    <text class="sc" x="100" y="116" text-anchor="middle">П</text></svg>
 </div>
+<div class="k-bar"></div><div class="k-grain"></div>
 
-<section><div class="w">
-  <div class="sh rv"><h2>Почему самостоятельно — долго и рискованно</h2><p>Каждый месяц к нам приходят клиенты с отказами. Почти всегда причина в мелочах, которые легко предусмотреть заранее.</p></div>
-  <div class="pains">
-    <div class="rv"><h3>Неверные документы</h3><p>Апостиль не той стороны, перевод без судебного переводчика — и подача откладывается на месяц.</p></div>
-    <div class="rv"><h3>Меняющиеся правила</h3><p>С 2024 года порядок подачи изменился трижды. Мы отслеживаем каждое изменение.</p></div>
-    <div class="rv"><h3>Языковой барьер</h3><p>В МУП и налоговой говорят только по-сербски. Наш специалист идёт с вами.</p></div>
-  </div>
-  <div class="split rv">
-    <div class="im"><img src="img/p10.webp" alt="Подписание документов" loading="lazy"></div>
-    <div class="tx"><span class="kick">Принцип работы</span><h3 style="margin-top:14px">Каждый документ проверяют двое</h3><p>Юрист готовит пакет, второй юрист сверяет его с актуальными требованиями МУП. Только после этого — подача.</p><p>Поэтому 98% наших клиентов получают ВНЖ с первого раза.</p>
-    <div class="sig"><img src="img/p49.webp" alt=""><div><b>Милица Йованович</b><span>управляющий партнёр</span></div></div></div>
-  </div>
-</div></section>
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><i>П</i>Право</a>
+  <nav><a href="#wiz">Подбор ВНЖ</a><a href="#srv">Услуги</a><a href="#steps">Этапы</a><a href="#price">Цены</a><a href="#faq">FAQ</a></nav>
+  <a class="btn sm" href="#cta" data-mag><span>Консультация</span></a>
+</header>
 
-<section id="wiz" style="padding-top:0"><div class="w">
-  <div class="wiz rv">
-    <div><span class="kick">Подбор за 1 минуту</span><h2>Какое основание для ВНЖ подходит вам?</h2><p class="lp">Ответьте на 3 вопроса — покажем оптимальный вариант, сроки и стоимость.</p></div>
-    <div class="qs" id="qs">
-      <div id="qbox"><div class="pg" id="pg"><i class="on"></i><i></i><i></i></div><div class="q" id="qt"></div><div class="o" id="qo"></div></div>
-      <div class="ans" id="ans"><span class="kick">Рекомендуем</span><h3 id="at"></h3><p id="ad" style="color:#B8C2D1"></p><ul id="al"></ul><a class="btn" href="#cta" id="ago">Обсудить с юристом →</a><button class="back" id="again" type="button">Пройти заново</button></div>
+<main id="top">
+<!-- ГЕРОЙ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"><img src="img/p19.webp" alt=""></div>
+  <div class="hero-g">
+    <div class="hero-t">
+      <p class="kick">Юридическая компания · Белград</p>
+      <h1 class="hero-h" id="hh">ВНЖ в Сербии <em>без очередей</em> и ошибок</h1>
+      <p class="hero-p hu">Сопровождаем переезд от первой консультации до получения белого картона. Переводы, апостили, МУП и налоговую берём на себя.</p>
+      <div class="hero-a hu"><a class="btn" href="#wiz" data-mag><span>Подобрать основание</span><i>→</i></a><a class="lnk" href="#price">Стоимость услуг</a></div>
+    </div>
+    <div class="hero-c" id="hc">
+      <div class="card3d" id="card" data-cur="Ваш картон">
+        <div class="cd-f">
+          <div class="cd-top"><span>Белый картон</span><span>№ 0418 / 2026</span></div>
+          <div class="cd-b"><div class="cd-ph"></div><dl><dt>Имя</dt><dd>Ваше имя</dd><dt>Основание</dt><dd>Работа · ИП</dd><dt>Действует до</dt><dd>12.2027</dd></dl></div>
+          <div class="cd-chip"></div><div class="cd-holo"></div>
+          <span class="cd-st">ОДОБРЕНО</span>
+        </div>
+      </div>
+      <div class="terms hu"><p class="kick">Сроки в 2026 году</p><ul><li>ВНЖ по работе <b>15–30 дней</b></li><li>Регистрация ИП <b>5 дней</b></li><li>ВНЖ по недвижимости <b>30–45 дней</b></li><li>ПМЖ <b>до 4 месяцев</b></li></ul></div>
     </div>
   </div>
-</div></section>
-
-<section id="srv" style="padding-top:0"><div class="w">
-  <div class="sh rv"><h2>Услуги</h2><p>Фиксированная стоимость без доплат «по ходу». Государственные пошлины — отдельно, по чекам.</p></div>
-  <div class="srv">
-    <div class="sv rv"><span class="num">I.</span><h3>ВНЖ по работе</h3><p>Оформляем трудовой договор с сербской компанией или вашей собственной, готовим пакет и подаём в МУП.</p><div class="meta"><div><b>от 450 €</b>стоимость</div><div><b>15–30 дн.</b>срок</div></div></div>
-    <div class="sv rv"><span class="num">II.</span><h3>Открытие ИП / ДОО</h3><p>Регистрация в АПР, налоговая, банковский счёт и бухгалтер. ИП с паушальным налогом — самый популярный вариант.</p><div class="meta"><div><b>от 350 €</b>стоимость</div><div><b>5–10 дн.</b>срок</div></div></div>
-    <div class="sv rv"><span class="num">III.</span><h3>ВНЖ по недвижимости</h3><p>Проверка объекта, сопровождение сделки у нотариуса, регистрация права собственности и подача на ВНЖ.</p><div class="meta"><div><b>от 900 €</b>стоимость</div><div><b>30–45 дн.</b>срок</div></div></div>
-    <div class="sv rv"><span class="num">IV.</span><h3>Воссоединение семьи</h3><p>Супруги и дети получают ВНЖ на основании вашего. Переводим и апостилируем свидетельства.</p><div class="meta"><div><b>от 250 €</b>за члена семьи</div><div><b>15–30 дн.</b>срок</div></div></div>
+  <div class="trust hu">
+    <div><b><span data-count="1800">1800</span>+</b><span>ВНЖ получено</span></div>
+    <div><b><span data-count="98">98</span>%</b><span>одобрений с первого раза</span></div>
+    <div><b><span data-count="7">7</span> лет</b><span>на рынке Сербии</span></div>
+    <div><b>3</b><span>языка: RU · EN · SR</span></div>
   </div>
-</div></section>
+</section>
 
-<section id="steps" style="padding-top:0"><div class="w">
-  <div class="sh rv"><h2>Как проходит работа</h2><p>Вы всегда знаете, на каком этапе дело — статус обновляется в общем чате.</p></div>
-  <div class="tl rv" id="tl"><span class="fill"></span>
-    <div data-n="1"><h3>Консультация</h3><p>Разбираем ситуацию, выбираем основание.</p><small>День 1</small></div>
-    <div data-n="2"><h3>Документы</h3><p>Список, переводы, апостили — подскажем, где сделать быстрее.</p><small>Дни 2–7</small></div>
-    <div data-n="3"><h3>Подача</h3><p>Идём в МУП вместе, переводчик и юрист рядом.</p><small>День 8</small></div>
-    <div data-n="4"><h3>Ожидание</h3><p>Отслеживаем статус и отвечаем на запросы инспектора.</p><small>15–30 дней</small></div>
-    <div data-n="5"><h3>Картон</h3><p>Получаете белый картон и рекомендации на продление.</p><small>Финиш</small></div>
+<!-- БОЛИ -->
+<section class="pains">
+  <div class="sh"><h2 class="h2" data-split>Почему самостоятельно — <em>долго и&nbsp;рискованно</em></h2><p data-up>Каждый месяц к нам приходят клиенты с отказами. Почти всегда причина в мелочах, которые легко предусмотреть заранее.</p></div>
+  <div class="pn">
+    <article><span class="stp no">ОТКАЗ</span><span class="stp yes">РЕШЕНО</span><b>01</b><h3>Неверные документы</h3><p>Апостиль не той стороны, перевод без судебного переводчика — и подача откладывается на месяц.</p></article>
+    <article><span class="stp no">ОТКАЗ</span><span class="stp yes">РЕШЕНО</span><b>02</b><h3>Меняющиеся правила</h3><p>С 2024 года порядок подачи изменился трижды. Мы отслеживаем каждое изменение.</p></article>
+    <article><span class="stp no">ОТКАЗ</span><span class="stp yes">РЕШЕНО</span><b>03</b><h3>Языковой барьер</h3><p>В МУП и налоговой говорят только по-сербски. Наш специалист идёт с вами.</p></article>
   </div>
-</div></section>
-
-<section id="price" style="padding-top:0"><div class="w">
-  <div class="sh rv"><h2>Стоимость</h2><p>Первая консультация 30 минут — бесплатно. При заключении договора скидка 10% на комплекс.</p></div>
-  <table class="tbl rv"><thead><tr><th>Услуга</th><th>Что входит</th><th>Цена</th></tr></thead><tbody>
-    <tr><td>Консультация юриста</td><td>Разбор ситуации, план действий</td><td>0 €</td></tr>
-    <tr><td>Регистрация ИП (паушал)</td><td>АПР, налоговая, счёт в банке</td><td>350 €</td></tr>
-    <tr><td>ВНЖ по работе «под ключ»</td><td>Договор, пакет, подача, сопровождение</td><td>от 450 €</td></tr>
-    <tr><td>ВНЖ по недвижимости</td><td>Проверка, сделка, регистрация, подача</td><td>от 900 €</td></tr>
-    <tr><td>Продление ВНЖ</td><td>Подготовка и подача</td><td>200 €</td></tr>
-    <tr><td>Бухгалтерия ИП</td><td>Ежемесячно, отчёты и налоги</td><td>от 60 €/мес</td></tr>
-  </tbody></table>
-</div></section>
-
-<section style="padding-top:0"><div class="w">
-  <div class="sh rv"><h2>Команда</h2><p>Лицензированные юристы, сертифицированные судебные переводчики и бухгалтеры.</p></div>
-  <div class="team">
-    <div class="tm rv"><div class="ph"><img src="img/p49.webp" alt="Милица Йованович" loading="lazy"></div><h3>Милица Јовановић</h3><p>Управляющий партнёр, адвокат</p></div>
-    <div class="tm rv"><div class="ph"><img src="img/p24.webp" alt="Андрей Ковалёв" loading="lazy"></div><h3>Андрей Ковалёв</h3><p>Юрист по миграционному праву</p></div>
-    <div class="tm rv"><div class="ph"><img src="img/p67.webp" alt="Ана Петрович" loading="lazy"></div><h3>Ана Петровић</h3><p>Судебный переводчик RU–SR</p></div>
+  <div class="split">
+    <figure data-img><img src="img/p10.webp" alt="Подписание документов" loading="lazy" data-parallax=".1"></figure>
+    <div class="sp-t"><p class="kick">Принцип работы</p><h3 class="h3" data-split>Каждый документ проверяют двое</h3><p data-up>Юрист готовит пакет, второй юрист сверяет его с актуальными требованиями МУП. Только после этого — подача.</p><p data-up>Поэтому 98% наших клиентов получают ВНЖ с первого раза.</p>
+      <div class="sig" data-up><img src="img/p49.webp" alt=""><div><b>Милица Йованович</b><span>управляющий партнёр</span></div></div></div>
   </div>
-  <div class="office rv"><img src="img/p15.webp" alt="Кабинет" loading="lazy"><img src="img/p66.webp" alt="Консультация" loading="lazy"><img src="img/p14.webp" alt="Переговорная" loading="lazy"></div>
-</div></section>
+</section>
 
-<section id="faq" style="padding-top:0"><div class="w faq">
-  <div class="rv"><h2 style="font-size:clamp(34px,4.2vw,58px)">Частые вопросы</h2></div>
-  <div>
-    <details class="rv" open><summary>Нужно ли находиться в Сербии во время оформления?</summary><p>Подача и получение картона — лично. Подготовить документы и открыть ИП можно удалённо по доверенности.</p></details>
-    <details class="rv"><summary>Можно ли работать удалённо на иностранную компанию?</summary><p>Да, самый частый вариант — открыть ИП в Сербии и заключить договор с вашим работодателем как подрядчик.</p></details>
-    <details class="rv"><summary>Что если откажут?</summary><p>Если отказ связан с нашей ошибкой — повторная подача бесплатно. Таких случаев меньше 2%.</p></details>
-    <details class="rv"><summary>Как оплатить услуги?</summary><p>50% при заключении договора, 50% после подачи. Принимаем перевод на сербский счёт, карту и наличные.</p></details>
+<!-- ПОДБОР -->
+<section class="wiz" id="wiz">
+  <div class="wz">
+    <div class="wz-l"><p class="kick">Подбор за 1 минуту</p><h2 class="h2" data-split>Какое основание подходит <em>вам?</em></h2><p data-up>Ответьте на 3 вопроса — покажем оптимальный вариант, сроки и стоимость.</p></div>
+    <div class="qs" id="qs">
+      <div id="qbox"><div class="pg" id="pg"><i class="on"></i><i></i><i></i></div><p class="qn" id="qn">Вопрос 1 из 3</p><div class="q" id="qt"></div><div class="o" id="qo"></div></div>
+      <div class="ans" id="ans" hidden><p class="kick">Рекомендуем</p><h3 id="at"></h3><p id="ad"></p><ul id="al"></ul><a class="btn" href="#cta" id="ago" data-mag><span>Обсудить с юристом</span><i>→</i></a><button class="back" id="again" type="button">↺ Пройти заново</button></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="cta" style="padding-top:0"><div class="w"><div class="cta rv">
-  <div><span class="kick">Бесплатно · 30 минут</span><h2 style="margin-top:16px">Запишитесь на консультацию</h2><p style="color:#B8C2D1;margin-top:18px" id="ctx">Юрист разберёт вашу ситуацию и предложит план с точными сроками и стоимостью.</p></div>
-  <div><form id="f" novalidate><input placeholder="Имя*" required><input placeholder="Телефон или Telegram*" required><select id="basis"><option>Основание пока не знаю</option><option>ВНЖ по работе</option><option>Открытие ИП / ДОО</option><option>ВНЖ по недвижимости</option><option>Воссоединение семьи</option></select><textarea rows="2" placeholder="Коротко о ситуации"></textarea><label class="chk"><input type="checkbox" required style="width:auto;padding:0"> Согласен на обработку персональных данных</label><button class="btn" type="submit">Записаться →</button></form>
-  <div class="ok" id="ok"><h3>Заявка принята</h3><p style="color:#B8C2D1">Юрист свяжется с вами в течение рабочего дня и предложит время консультации.</p></div></div>
-</div></div></section>
+<!-- УСЛУГИ: раскрывающиеся панели -->
+<section class="srv" id="srv">
+  <div class="sh"><h2 class="h2" data-split>Услуги</h2><p data-up>Фиксированная стоимость без доплат «по ходу». Государственные пошлины — отдельно, по чекам.</p></div>
+  <div class="acc" id="acc">
+    <article class="ac on"><span class="num">I</span><div class="ac-in"><h3>ВНЖ по работе</h3><p>Оформляем трудовой договор с сербской компанией или вашей собственной, готовим пакет и подаём в МУП.</p><div class="meta"><div><b>от 450 €</b>стоимость</div><div><b>15–30 дн.</b>срок</div></div></div></article>
+    <article class="ac"><span class="num">II</span><div class="ac-in"><h3>Открытие ИП / ДОО</h3><p>Регистрация в АПР, налоговая, банковский счёт и бухгалтер. ИП с паушальным налогом — самый популярный вариант.</p><div class="meta"><div><b>от 350 €</b>стоимость</div><div><b>5–10 дн.</b>срок</div></div></div></article>
+    <article class="ac"><span class="num">III</span><div class="ac-in"><h3>ВНЖ по недвижимости</h3><p>Проверка объекта, сопровождение сделки у нотариуса, регистрация права собственности и подача на ВНЖ.</p><div class="meta"><div><b>от 900 €</b>стоимость</div><div><b>30–45 дн.</b>срок</div></div></div></article>
+    <article class="ac"><span class="num">IV</span><div class="ac-in"><h3>Воссоединение семьи</h3><p>Супруги и дети получают ВНЖ на основании вашего. Переводим и апостилируем свидетельства.</p><div class="meta"><div><b>от 250 €</b>за члена семьи</div><div><b>15–30 дн.</b>срок</div></div></div></article>
+  </div>
+</section>
+
+<!-- ЭТАПЫ: дело проходит путь до штампа -->
+<section class="steps" id="steps">
+  <div class="st-pin">
+    <div class="st-l">
+      <p class="kick">Как проходит работа</p>
+      <h2 class="h2" data-split>От консультации до&nbsp;картона</h2>
+      <ol class="st-list" id="stl">
+        <li><b>1</b><div><h3>Консультация</h3><p>Разбираем ситуацию, выбираем основание.</p></div><small>День 1</small></li>
+        <li><b>2</b><div><h3>Документы</h3><p>Список, переводы, апостили — подскажем, где быстрее.</p></div><small>Дни 2–7</small></li>
+        <li><b>3</b><div><h3>Подача</h3><p>Идём в МУП вместе, переводчик и юрист рядом.</p></div><small>День 8</small></li>
+        <li><b>4</b><div><h3>Ожидание</h3><p>Отслеживаем статус и отвечаем на запросы инспектора.</p></div><small>15–30 дней</small></li>
+        <li><b>5</b><div><h3>Картон</h3><p>Получаете белый картон и план продления.</p></div><small>Финиш</small></li>
+      </ol>
+    </div>
+    <div class="st-r">
+      <div class="file" id="file">
+        <div class="fi-h"><span>Дело № 2026/0418</span><span id="fst">в работе</span></div>
+        <h4>Иван&nbsp;П. · ВНЖ по работе</h4>
+        <ul class="fi-l" id="fil">
+          <li>Анкета и основание</li><li>Паспорт · перевод</li><li>Апостиль диплома</li><li>Трудовой договор</li><li>Подача в МУП</li><li>Запрос инспектора · ответ</li><li>Решение</li>
+        </ul>
+        <div class="fi-bar"><i id="fib"></i></div>
+        <span class="fi-stamp" id="fstamp">ОДОБРЕНО</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section class="price" id="price">
+  <div class="sh"><h2 class="h2" data-split>Стоимость</h2><p data-up>Первая консультация 30 минут — бесплатно. При заключении договора скидка 10% на комплекс.</p></div>
+  <div class="tbl" id="tbl">
+    <div class="tr th"><span>Услуга</span><span>Что входит</span><span>Цена</span></div>
+    <div class="tr"><span>Консультация юриста</span><span>Разбор ситуации, план действий</span><b>0 €</b></div>
+    <div class="tr"><span>Регистрация ИП (паушал)</span><span>АПР, налоговая, счёт в банке</span><b>350 €</b></div>
+    <div class="tr"><span>ВНЖ по работе «под ключ»</span><span>Договор, пакет, подача, сопровождение</span><b>от 450 €</b></div>
+    <div class="tr"><span>ВНЖ по недвижимости</span><span>Проверка, сделка, регистрация, подача</span><b>от 900 €</b></div>
+    <div class="tr"><span>Продление ВНЖ</span><span>Подготовка и подача</span><b>200 €</b></div>
+    <div class="tr"><span>Бухгалтерия ИП</span><span>Ежемесячно, отчёты и налоги</span><b>от 60 €/мес</b></div>
+  </div>
+</section>
+
+<!-- КОМАНДА -->
+<section class="team">
+  <div class="sh"><h2 class="h2" data-split>Команда</h2><p data-up>Лицензированные юристы, сертифицированные судебные переводчики и бухгалтеры.</p></div>
+  <div class="tm-g">
+    <figure class="tm"><div data-img><img src="img/p49.webp" alt="Милица Йованович" loading="lazy"></div><figcaption><h3>Милица Јовановић</h3><p>Управляющий партнёр, адвокат</p></figcaption></figure>
+    <figure class="tm"><div data-img><img src="img/p24.webp" alt="Андрей Ковалёв" loading="lazy"></div><figcaption><h3>Андрей Ковалёв</h3><p>Юрист по миграционному праву</p></figcaption></figure>
+    <figure class="tm"><div data-img><img src="img/p67.webp" alt="Ана Петрович" loading="lazy"></div><figcaption><h3>Ана Петровић</h3><p>Судебный переводчик RU–SR</p></figcaption></figure>
+  </div>
+  <div class="office" data-marquee data-speed="50"><div class="mq-t"><span><img src="img/p15.webp" alt="Кабинет" loading="lazy"><img src="img/p66.webp" alt="Консультация" loading="lazy"><img src="img/p14.webp" alt="Переговорная" loading="lazy"></span><span><img src="img/p15.webp" alt="" loading="lazy"><img src="img/p66.webp" alt="" loading="lazy"><img src="img/p14.webp" alt="" loading="lazy"></span></div></div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <h2 class="h2" data-split>Частые вопросы</h2>
+  <div class="fq">
+    <div class="fq-i open"><button aria-expanded="true">Нужно ли находиться в Сербии во время оформления?<i></i></button><div class="fq-a"><p>Подача и получение картона — лично. Подготовить документы и открыть ИП можно удалённо по доверенности.</p></div></div>
+    <div class="fq-i"><button aria-expanded="false">Можно ли работать удалённо на иностранную компанию?<i></i></button><div class="fq-a"><p>Да, самый частый вариант — открыть ИП в Сербии и заключить договор с вашим работодателем как подрядчик.</p></div></div>
+    <div class="fq-i"><button aria-expanded="false">Что если откажут?<i></i></button><div class="fq-a"><p>Если отказ связан с нашей ошибкой — повторная подача бесплатно. Таких случаев меньше 2%.</p></div></div>
+    <div class="fq-i"><button aria-expanded="false">Как оплатить услуги?<i></i></button><div class="fq-a"><p>50% при заключении договора, 50% после подачи. Принимаем перевод на сербский счёт, карту и наличные.</p></div></div>
+  </div>
+</section>
+
+<!-- ЗАЯВКА -->
+<section class="cta" id="cta">
+  <div class="ct">
+    <div class="ct-l"><p class="kick">Бесплатно · 30 минут</p><h2 class="h2" data-split>Запишитесь на&nbsp;консультацию</h2><p class="ct-s" id="ctx">Юрист разберёт вашу ситуацию и предложит план с точными сроками и стоимостью.</p></div>
+    <div class="ct-r">
+      <form id="f" novalidate>
+        <label class="fl"><input required placeholder=" "><span>Имя*</span></label>
+        <label class="fl"><input required placeholder=" "><span>Телефон или Telegram*</span></label>
+        <p class="lbl">Основание</p>
+        <div class="chips" id="basis"><button type="button" class="on">Пока не знаю</button><button type="button">ВНЖ по работе</button><button type="button">Открытие ИП / ДОО</button><button type="button">ВНЖ по недвижимости</button><button type="button">Воссоединение семьи</button></div>
+        <label class="fl"><textarea rows="2" placeholder=" "></textarea><span>Коротко о ситуации</span></label>
+        <label class="chk"><input type="checkbox" required><i></i>Согласен на обработку персональных данных</label>
+        <button class="btn" type="submit" data-mag><span>Записаться</span><i>→</i></button>
+      </form>
+      <div class="ok" id="ok" hidden><span class="ok-st">ПРИНЯТО</span><h3>Заявка принята</h3><p>Юрист свяжется с вами в течение рабочего дня и предложит время консультации.</p></div>
+    </div>
+  </div>
+</section>
 </main>
-<footer><div class="w"><span>© 2026 Право · Белград</span><span>Демо-проект студии noise. Компания вымышленная.</span></div></footer>
-<script>
-const $=id=>document.getElementById(id);
-const Q=[['Чем вы планируете заниматься в Сербии?',[['Работать удалённо','r'],['Вести свой бизнес','b'],['Купить недвижимость','n'],['Переехать к супругу','f']]],
- ['Есть ли у вас сербский работодатель?',[['Да, есть оффер','y'],['Нет','n']]],
- ['С вами переезжает семья?',[['Да','y'],['Нет, один','n']]]];
-const R={r:['ВНЖ через ИП','Открываете ИП с паушальным налогом и получаете ВНЖ как его владелец — самый быстрый вариант для удалёнщиков.',['ИП за 5 дней','ВНЖ на 1 год с продлением','Налог от 100 € в месяц'],'Открытие ИП / ДОО'],
- b:['ВНЖ по бизнесу (ДОО)','Регистрируете компанию и оформляете себя директором. Подходит для команды и оборота от 50 000 €.',['Регистрация ДОО','Трудовой договор директора','ВНЖ до 3 лет'],'Открытие ИП / ДОО'],
- n:['ВНЖ по недвижимости','Покупка любой жилой недвижимости даёт право на ВНЖ на 1 год с продлением.',['Проверка объекта','Сделка у нотариуса','Подача на ВНЖ'],'ВНЖ по недвижимости'],
- f:['Воссоединение семьи','ВНЖ на основании ВНЖ или гражданства супруга. Нужны свидетельство о браке и апостиль.',['Перевод документов','Подача за вас и детей','15–30 дней'],'Воссоединение семьи']};
-let k=0,A=[];
-function q(){const [t,o]=Q[k];$('qt').textContent=t;$('qo').innerHTML=o.map(([x,v])=>`<button data-v="${v}">${x}</button>`).join('');[...$('pg').children].forEach((i,j)=>i.classList.toggle('on',j<=k))}
-$('qo').onclick=e=>{const b=e.target.closest('button');if(!b)return;A.push(b.dataset.v);k++;if(k<Q.length)return q();
- let key=A[0];if(key==='r'&&A[1]==='y')key='w';const r=key==='w'?['ВНЖ по работе','У вас есть сербский работодатель — оформим ВНЖ на основании трудового договора.',['Проверка договора','Пакет документов','15–30 дней'],'ВНЖ по работе']:R[key];
- $('at').textContent=r[0];$('ad').textContent=r[1];const l=[...r[2]];if(A[2]==='y')l.push('+ ВНЖ для семьи по воссоединению');$('al').innerHTML=l.map(x=>`<li>${x}</li>`).join('');
- $('qbox').style.display='none';$('ans').style.display='block';$('ago').onclick=()=>{$('basis').value=r[3];$('ctx').textContent='Подобранный вариант: '+r[0]+'. Юрист уточнит детали и сроки.'}};
-$('again').onclick=()=>{k=0;A=[];$('qbox').style.display='';$('ans').style.display='none';q()};q();
-$('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=i.type==='checkbox'?!i.checked:!i.value.trim();i.style.borderColor=b?'#E5736A':'';if(i.type==='checkbox')i.parentElement.style.color=b?'#E5736A':'';if(b)ok=false});if(ok){e.target.style.display='none';$('ok').style.display='block'}};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-</script>
+
+<footer class="ft">
+  <a class="ft-big" href="#top" aria-label="Наверх"><i>Право</i></a>
+  <div class="ft-r"><span>© 2026 Право · Белград</span><span>Пн–Пт 9:00–18:00</span><span>Демо-проект студии noise. Компания вымышленная.</span></div>
+</footer>
+
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
